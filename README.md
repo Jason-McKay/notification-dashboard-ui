@@ -112,6 +112,16 @@ matches a route.
 CI ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs `npm ci`, lint, test and a
 production build on every push and pull request to `main`, on the Node version in `.nvmrc`.
 
+## Messaging suite
+
+This dashboard is one of five repositories in the same portfolio suite:
+
+- [`notification-platform`](https://github.com/Jason-McKay/notification-platform) — Event-driven notification backend (Spring Boot, Kafka, Redis, MySQL, Prometheus/Grafana)
+- [`notification-dashboard-ui`](https://github.com/Jason-McKay/notification-dashboard-ui) — Angular dashboard for monitoring and replaying notifications *(this repo)*
+- [`message-inspector`](https://github.com/Jason-McKay/message-inspector) — Kafka/Redis message inspection service with an MCP server
+- [`message-inspector-ui`](https://github.com/Jason-McKay/message-inspector-ui) — Angular UI for browsing, filtering, and replaying messages
+- [`messaging-triage-assistant`](https://github.com/Jason-McKay/messaging-triage-assistant) — Read-only Spring AI + Ollama + MCP assistant that explains failed messages across both backends
+
 ## More
 
 - [`CLAUDE.md`](CLAUDE.md): commands, conventions and the gotchas.
@@ -119,3 +129,4 @@ production build on every push and pull request to `main`, on the Node version i
 - The backend's [decision records](https://github.com/Jason-McKay/notification-platform/tree/main/docs/adr),
   in particular 0003 (why reads come from the worker) and 0005 (the delivery states and the
   read api this dashboard consumes).
+- [`LICENSE`](LICENSE): MIT.
